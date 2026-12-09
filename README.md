@@ -7,7 +7,7 @@
 ## 주차별 프로젝트 한눈에 보기
 
 | 주차 | 저장소 | 핵심 구현 키워드 |
-| :---: | :--- | :---: | :--- |
+| :---: | :---: | :--- |
 | **1주차** | [tiresomenist/GameTechLabWeek1](https://github.com/tiresomenist/GameTechLabWeek1)  | 2D 서바이벌 게임(`Orbit`), DirectXTex, HLSL, BGM/SFX 사운드, 레벨업 카드, 로컬 리더보드 |
 | **2주차** | [tiresomenist/GameTechLabWeek2](https://github.com/tiresomenist/GameTechLabWeek2)  | 3D 엔진 코어(`FVector`/`FMatrix`/MVP), `UObject`(RTTI)·Factory, `new/delete` 오버로딩, 레이캐스팅 피킹(Möller–Trumbore), 3D 기즈모, JSON 씬 직렬화, ImGui 콘솔(`UE_LOG`) |
 | **3주차** | [tiresomenist/GameTechLabWeek3](https://github.com/tiresomenist/GameTechLabWeek3)  | 빌보드 문자열·UUID 렌더링, Batch Line(월드 그리드·AABB), ViewMode(Lit/Unlit/Wireframe), ShowFlag, `editor.ini`, `FName`, SubUV 스프라이트, 쿼터니언·스텐실 하이라이트 |
