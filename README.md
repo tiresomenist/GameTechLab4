@@ -22,7 +22,7 @@
 | **12주차** | [ppika-chu/week12_team7](https://github.com/ppika-chu/week12_team7) | 🔒 Private | 파티클 시스템·에디터(Sprite·Mesh·Beam·Ribbon Emitter), 거리 기반 LOD, 파티클 BVH·충돌(Collision), 가속도/회전 모듈, 커브 에디터, Particle Thumbnail, 시퀀서·사운드 연출, 심볼 서버·크래시 덤프 디버깅 |
 | **13주차** | [Seokwon-Park/Techlab4_Week13_Team8](https://github.com/Seokwon-Park/Techlab4_Week13_Team8) | 🔒 Private | PhysX(스태틱/스켈레탈 물리·래그돌·CCD), NvCloth, CUDA, Physics Asset 에디터, 차량 Pawn(4륜 서스펜션·레이싱 데모), 데이터/컴포넌트 블루프린트, Enhanced Input, 레벨 에디터 편의 기능(Undo/Redo·다중 선택·World Settings·GameMode), DOF |
 | **14주차** | [Y0ngjun/GTL4WEEK14TEAM1](https://github.com/Y0ngjun/GTL4WEEK14TEAM1) | 🔒 Private | 16비트 높이맵 지형 렌더링, PhysX HeightField 지형 물리 충돌·경사 보행, 화면 우클릭 이동(레이캐스팅) |
-| **15주차** | [tiresomenist/GTLWeek15Team3](https://github.com/tiresomenist/GTLWeek15Team3) / [wewe231223/Macaw](https://github.com/wewe231223/Macaw) | Public / 🔒 | 자체 C++ 3D 게임 엔진(PhysX, GAS, VFX, 천 시뮬레이션), 보스전·액션 게임(`GTLWeek15Team3Game`, 락온·공격 VFX·보스 BGM 등) |
+| **15주차** | [tiresomenist/GTLWeek15Team3](https://github.com/tiresomenist/GTLWeek15Team3)| Public | 자체 C++ 3D 게임 엔진(PhysX, GAS, VFX, 천 시뮬레이션), 보스전·액션 게임(`GTLWeek15Team3Game`, 락온·공격 VFX·보스 BGM 등) |
 
 ## 기술 영역별 요약
 
